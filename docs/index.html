@@ -4,30 +4,36 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>VERAGMIL | Robotic Granular Food Manipulation</title>
-  <meta name="description" content="VERAGMIL uses virtual reality demonstrations and imitation learning for robotic granular food manipulation in robot-assisted feeding.">
+  <title>VERAGMIL: Robot Learning of Contact-Rich Granular Material Manipulation</title>
+  <meta name="description" content="VERAGMIL combines GPU-accelerated granular physics with a virtual reality interface so robots can learn contact-rich granular material manipulation from human demonstrations. Evaluated on robotic food scooping for assisted feeding (IROS 2025).">
   <meta name="author" content="Amanuel Ergogo, Diego Dall'Alba, Przemyslaw Korzeniowski">
-  <meta name="keywords" content="VERAGMIL, robot-assisted feeding, robotic food manipulation, granular food manipulation, imitation learning, learning from demonstration, virtual reality, robotic scooping, assistive robotics, Isaac Sim">
+  <meta name="keywords" content="VERAGMIL, granular material manipulation, contact-rich manipulation, robot learning, imitation learning, offline reinforcement learning, learning from demonstration, virtual reality teleoperation, robotic scooping, robot-assisted feeding, Isaac Sim, Isaac Lab">
   <link rel="canonical" href="https://amanuelergogo.github.io/VERAGMIL/">
 
-  <!-- Google Scholar / Highwire Press metadata: keep the published title exact. -->
+  <!-- Google Scholar / Highwire Press metadata: describes the peer-reviewed IEEE version of record.
+       Its title must stay exactly as published. The arXiv preprint (extended title) is indexed from arXiv itself. -->
   <meta name="citation_title" content="VERAGMIL: Virtual Environment for Scooping Granular Foods with Imitation Learning Models">
   <meta name="citation_author" content="Ergogo, Amanuel">
+  <meta name="citation_author_institution" content="Sano Centre for Computational Personalized Medicine">
+  <meta name="citation_author_institution" content="University of South Florida">
   <meta name="citation_author" content="Dall'Alba, Diego">
+  <meta name="citation_author_institution" content="Sano Centre for Computational Personalized Medicine">
+  <meta name="citation_author_institution" content="University of Verona">
   <meta name="citation_author" content="Korzeniowski, Przemyslaw">
+  <meta name="citation_author_institution" content="Sano Centre for Computational Personalized Medicine">
   <meta name="citation_publication_date" content="2025/10/25">
   <meta name="citation_conference_title" content="2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)">
   <meta name="citation_firstpage" content="13075">
   <meta name="citation_lastpage" content="13082">
   <meta name="citation_doi" content="10.1109/IROS60139.2025.11247362">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.18258">
-  <meta name="citation_arxiv_id" content="2608.18258">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="VERAGMIL | Robotic Granular Food Manipulation">
-  <meta property="og:description" content="Learning robotic granular food manipulation from virtual reality demonstrations for robot-assisted feeding.">
+  <meta property="og:title" content="VERAGMIL: Robot Learning of Contact-Rich Granular Material Manipulation">
+  <meta property="og:description" content="Teach robots contact-rich granular material manipulation by demonstrating in VR. GPU-accelerated granular physics, VR demonstrations, and a benchmark of BC, BC-RNN and BCQ on scooping seven granular foods. IROS 2025.">
   <meta property="og:url" content="https://amanuelergogo.github.io/VERAGMIL/">
-  <meta property="og:image" content="https://amanuelergogo.github.io/VERAGMIL/assets/granular-foods.png">
+  <meta property="og:image" content="https://amanuelergogo.github.io/VERAGMIL/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VERAGMIL simulated robot scooping and transporting several granular foods">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -37,25 +43,31 @@
     "@type": "ScholarlyArticle",
     "name": "VERAGMIL: Virtual Environment for Scooping Granular Foods with Imitation Learning Models",
     "headline": "VERAGMIL: Virtual Environment for Scooping Granular Foods with Imitation Learning Models",
-    "description": "A virtual reality and high-fidelity simulation framework for collecting demonstrations and training imitation learning policies for granular food manipulation in robot-assisted feeding.",
+    "alternativeHeadline": "VERAGMIL: A Virtual Environment for Robot Learning of Contact-Rich Granular Material Manipulation",
+    "description": "A virtual reality and GPU-accelerated simulation framework for collecting human demonstrations and training robot policies for contact-rich granular material manipulation, evaluated on granular food scooping and transport for robot-assisted feeding.",
     "datePublished": "2025-10-25",
     "pagination": "13075-13082",
     "identifier": [
       "https://doi.org/10.1109/IROS60139.2025.11247362",
+      "https://doi.org/10.48550/arXiv.2608.18258",
       "https://arxiv.org/abs/2608.18258"
     ],
     "url": "https://amanuelergogo.github.io/VERAGMIL/",
-    "image": "https://amanuelergogo.github.io/VERAGMIL/assets/granular-foods.png",
+    "image": "https://amanuelergogo.github.io/VERAGMIL/assets/og-image.jpg",
     "author": [
-      {"@type": "Person", "name": "Amanuel Ergogo", "url": "https://sites.google.com/view/amanuel-ergogo/"},
-      {"@type": "Person", "name": "Diego Dall'Alba"},
-      {"@type": "Person", "name": "Przemyslaw Korzeniowski"}
+      {"@type": "Person", "name": "Amanuel Ergogo", "url": "https://sites.google.com/view/amanuel-ergogo/",
+       "affiliation": [{"@type": "Organization", "name": "Sano Centre for Computational Personalized Medicine"}, {"@type": "Organization", "name": "University of South Florida"}]},
+      {"@type": "Person", "name": "Diego Dall'Alba",
+       "affiliation": [{"@type": "Organization", "name": "Sano Centre for Computational Personalized Medicine"}, {"@type": "Organization", "name": "University of Verona"}]},
+      {"@type": "Person", "name": "Przemyslaw Korzeniowski",
+       "affiliation": [{"@type": "Organization", "name": "Sano Centre for Computational Personalized Medicine"}]}
     ],
     "publisher": {"@type": "Organization", "name": "IEEE"},
     "isPartOf": {
       "@type": "PublicationEvent",
       "name": "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
     },
+    "funder": [{"@type": "Organization", "name": "European Union Horizon 2020 research and innovation programme (grant agreement No 857533)"}],
     "sameAs": [
       "https://doi.org/10.1109/IROS60139.2025.11247362",
       "https://arxiv.org/abs/2608.18258",
@@ -63,13 +75,14 @@
       "https://amanuelergogo.github.io/VERAGMIL/assets/veragmil-film.mp4"
     ],
     "keywords": [
-      "robot-assisted feeding",
-      "granular food manipulation",
+      "granular material manipulation",
+      "contact-rich manipulation",
+      "robot learning",
       "imitation learning",
-      "learning from demonstration",
+      "offline reinforcement learning",
       "virtual reality",
       "robotic scooping",
-      "assistive robotics"
+      "robot-assisted feeding"
     ]
   }
   </script>
@@ -81,9 +94,10 @@
     <a class="wordmark" href="#top" aria-label="VERAGMIL home">VERAGMIL</a>
     <nav aria-label="Main navigation">
       <a href="#overview">Overview</a>
-      <a href="#approach">Approach</a>
-      <a href="#simulations">Simulations</a>
+      <a href="#approach">Method</a>
+      <a href="#evaluation">Evaluation</a>
       <a href="#results">Results</a>
+      <a href="#details">Details</a>
       <a href="#paper">Paper</a>
       <a href="#citation">Citation</a>
     </nav>
@@ -91,129 +105,205 @@
 
   <main id="top">
     <section class="hero" aria-labelledby="page-title">
-      <h1 id="page-title">VERAGMIL</h1>
-      <p class="subtitle">Learning robotic granular food manipulation from virtual reality demonstrations</p>
-      <p class="project-context">An imitation-learning framework for robot-assisted feeding</p>
-
-      <p class="authors">
-        <a href="https://sites.google.com/view/amanuel-ergogo/">Amanuel Ergogo</a>,
-        Diego Dall'Alba, and Przemyslaw Korzeniowski
+      <h1 id="page-title">A Virtual Environment for Robot Learning of Contact-Rich Granular Material Manipulation</h1>
+      <ul class="author-list" aria-label="Authors">
+        <li>
+          <a href="https://sites.google.com/view/amanuel-ergogo/">
+            <img src="assets/people/amanuel-ergogo.jpg" alt="" width="76" height="76">
+            <span class="author-name">Amanuel Ergogo<sup>1,3</sup></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://sano.science/people/diego-dallalba/">
+            <img src="assets/people/diego-dallalba.jpg" alt="" width="76" height="76">
+            <span class="author-name">Diego Dall'Alba<sup>1,2</sup></span>
+          </a>
+        </li>
+        <li>
+          <a href="https://sano.science/people/przemyslaw-korzeniowski/">
+            <img src="assets/people/przemyslaw-korzeniowski.jpg" alt="" width="76" height="76">
+            <span class="author-name">Przemyslaw Korzeniowski<sup>1</sup></span>
+          </a>
+        </li>
+      </ul>
+      <p class="affiliations">
+        <span><sup>1</sup>Sano Centre for Computational Personalized Medicine, Kraków, Poland</span>
+        <span><sup>2</sup>University of Verona, Italy</span>
+        <span><sup>3</sup>University of South Florida, Tampa, USA</span>
       </p>
-      <p class="venue">2025 IEEE/RSJ International Conference on Intelligent Robots and Systems</p>
+      <div class="institution-logos" aria-label="Institutions">
+        <a href="https://sano.science/"><img src="assets/logos/sano.svg" alt="Sano Centre for Computational Personalized Medicine" height="34"></a>
+        <a href="https://www.univr.it/en/"><img src="assets/logos/univr.png" alt="University of Verona" height="34"></a>
+        <a href="https://www.usf.edu/"><img src="assets/logos/usf.svg" alt="University of South Florida" height="34"></a>
+      </div>
+      <p class="venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS) 2025</p>
 
       <div class="links" aria-label="Project links">
-        <a class="primary" href="https://arxiv.org/pdf/2608.18258">Paper</a>
+        <a class="primary" href="https://arxiv.org/pdf/2608.18258">Paper (PDF)</a>
         <a href="https://doi.org/10.1109/IROS60139.2025.11247362">IEEE</a>
         <a href="https://arxiv.org/abs/2608.18258">arXiv</a>
         <a href="https://github.com/AmanuelErgogo/VERAGMIL">Code</a>
         <a href="assets/veragmil-film.mp4">Video</a>
+        <a href="#citation">Cite</a>
       </div>
+
+      <p class="tagline">Robotic manipulation of granular materials is critical to applications ranging from food handling and agriculture to industrial material processing, yet their complex, contact-dependent behavior makes conventional modeling and control challenging. Learning from human demonstrations offers a promising alternative, but acquiring high-quality demonstrations remains a bottleneck. <strong>VERAGMIL</strong> addresses this gap by integrating GPU-accelerated granular simulation with an intuitive virtual reality interface, enabling efficient demonstration collection, robot learning, and systematic evaluation without the cost and constraints of extensive physical experimentation.</p>
 
       <figure class="hero-media">
         <video class="media-video hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/veragmil-overview.jpg" width="1280" height="720" aria-label="VERAGMIL simulation showing an xArm7 robot scooping and transporting different granular foods">
           <source src="assets/veragmil-overview.mp4" type="video/mp4">
           <a href="assets/veragmil-overview.mp4">View the VERAGMIL overview clip.</a>
         </video>
-        <figcaption>Simulated scooping and transport across granular foods with different physical properties.</figcaption>
+        <figcaption>A simulated xArm7 robot scooping and transporting granular foods with different shapes, sizes and physical properties.</figcaption>
       </figure>
+
+      <ul class="key-numbers" aria-label="Key results">
+        <li><strong>80% <span>vs</span> 68%</strong> task success when trained on VR demonstrations vs 3D space-mouse demonstrations (BCQ, all foods)</li>
+        <li><strong>8 <span>vs</span> 15</strong> food pieces spilled on average, VR vs space-mouse demonstrations (BCQ, training foods)</li>
+        <li><strong>60&ndash;75%</strong> success on foods the robot never saw in training (BCQ, VR demonstrations)</li>
+        <li><strong>1 GPU</strong> every experiment ran on a desktop with a consumer RTX&nbsp;4060</li>
+      </ul>
     </section>
 
-    <section id="overview" class="section prose">
+    <section id="overview" class="section alt">
       <h2>Overview</h2>
-      <p>VERAGMIL is a simulation and data-collection framework for teaching robots to scoop and transport granular foods. It combines GPU-accelerated physics with a virtual reality interface so a person can demonstrate the task directly in 3D. The resulting data supports imitation learning for robot-assisted feeding scenarios where spillage and variation in food properties matter.</p>
-      <p>The study compares policies trained from VR and 3D space-mouse demonstrations using Behavioral Cloning (BC), recurrent Behavioral Cloning (BC-RNN), and Batch-Constrained Q-learning (BCQ). Performance is evaluated through task success, spillage, completion time, and generalization to unseen food items.</p>
+      <div class="overview-grid">
+      <div class="card"><h3>The problem</h3><p> Granular materials are made of many small, loose pieces. Depending on how they are pushed, they behave like a solid or like a fluid, so a spoon motion that works well for one material can spill another. That makes hand-designed robot controllers brittle. It matters most for assistive robots that help people eat, where every spill counts.</p></div>
+      <div class="card"><h3>The idea</h3><p> Robots can learn skills by imitating people, but recording good demonstrations with real food is slow and messy, and common input devices such as a 3D space mouse make precise scooping difficult. VERAGMIL moves this process into simulation. GPU-accelerated granular physics in NVIDIA Isaac Sim and Isaac Lab is paired with a virtual reality interface, so a person can demonstrate scooping naturally in 3D and the recorded data trains robot policies.</p></div>
+      <div class="card"><h3>Scope</h3><p> Robot-assisted feeding is the motivating application and the testbed: every experiment uses granular foods. The framework is built to be adapted to other granular manipulation skills with small task-specific changes.</p></div>
+      </div>
+
+      <h3 class="sub">Contributions</h3>
+      <ol class="contributions">
+        <li>A VR-based simulation framework for granular manipulation, combining high-fidelity GPU physics with a virtual reality interface for capturing precise human demonstrations.</li>
+        <li>A benchmark of three learning methods (BC, BC-RNN and BCQ) on granular scooping and transport, compared with a human-expert baseline and tested on foods unseen during training.</li>
+        <li>A controlled comparison of demonstration interfaces, VR vs 3D space mouse, showing that VR demonstrations produce stronger policies that generalize better.</li>
+      </ol>
+
+      <h3 class="sub">Key terms</h3>
+      <dl class="terms">
+        <div><dt>Imitation learning</dt><dd>The robot learns a policy, a mapping from what it senses to how it moves, by copying recorded human demonstrations.</dd></div>
+        <div><dt>BC</dt><dd>Behavioral Cloning: directly predicts the demonstrated action from the current observation.</dd></div>
+        <div><dt>BC-RNN</dt><dd>Behavioral Cloning with a recurrent neural network, so the policy can use the recent history of the motion.</dd></div>
+        <div><dt>BCQ</dt><dd>Batch-Constrained Q-learning: an offline reinforcement-learning method that learns from the same fixed demonstrations, estimates the long-term value of actions, and stays close to what was demonstrated.</dd></div>
+        <div><dt>Success</dt><dd>A trial succeeds when the robot transports the food while spilling less than 5% of the total volume.</dd></div>
+        <div><dt>VRI / 3DM</dt><dd>Demonstrations recorded through the virtual reality interface (VRI) or a 3D space mouse (3DM).</dd></div>
+      </dl>
     </section>
 
     <section id="approach" class="section">
       <h2>How it works</h2>
       <figure class="system-figure">
         <img src="assets/system-overview.png" alt="VERAGMIL system diagram connecting the granular-food simulation, VR interface, and imitation-learning pipeline" width="1811" height="691" loading="lazy">
-        <figcaption>The framework links a robot-assisted feeding simulation, demonstration interfaces, and policy learning.</figcaption>
+        <figcaption>The framework links a granular-material simulation (robots, sensors and foods), demonstration interfaces, and policy learning.</figcaption>
       </figure>
 
       <ol class="steps">
-        <li><strong>Simulate.</strong> Granular foods with varied shapes and physical properties are modeled in NVIDIA Isaac Sim and Isaac Lab.</li>
-        <li><strong>Demonstrate.</strong> An operator records precise scooping and transport trajectories through VR; a 3D space mouse provides a comparison condition.</li>
-        <li><strong>Learn and evaluate.</strong> Imitation-learning policies are tested against a human-expert baseline and on food items not seen during training.</li>
+        <li><strong>Simulate.</strong> Each food is modeled as many small rigid pieces with its own shape, size, density, friction and restitution, simulated on the GPU in NVIDIA Isaac Sim and Isaac Lab.</li>
+        <li><strong>Demonstrate.</strong> An operator in a VR headset guides the robot's spoon through scooping and transport. The same task is also recorded with a 3D space mouse for comparison.</li>
+        <li><strong>Learn and evaluate.</strong> BC, BC-RNN and BCQ policies are trained on the demonstrations, then compared with a human-expert baseline and tested on foods held out from training.</li>
       </ol>
     </section>
 
-    <section class="section" aria-labelledby="study-title">
+    <section id="evaluation" class="section alt" aria-labelledby="study-title">
       <h2 id="study-title">Evaluation design</h2>
-      <p class="section-intro">The experiments separate two questions: how well different imitation-learning models perform, and how the demonstration interface affects the learned policy.</p>
+      <p class="section-intro">The experiments answer two questions: which learning method works best, and how much the demonstration interface affects the learned policy.</p>
       <div class="demo-grid study-grid">
         <figure>
           <video class="media-video deferred-video" muted loop playsinline preload="none" poster="assets/study-evaluation.jpg" width="1280" height="720" aria-label="Evaluation diagram comparing BC, BC-RNN, and BCQ policies with a human baseline">
             <source data-src="assets/study-evaluation.mp4" type="video/mp4">
             <a href="assets/study-evaluation.mp4">View the model-evaluation clip.</a>
           </video>
-          <figcaption><strong>2. Evaluate.</strong> BC, BC-RNN, and BCQ are tested on diverse granular foods and benchmarked against a human baseline.</figcaption>
+          <figcaption><strong>Which method?</strong> BC, BC-RNN and BCQ are trained on 120 VR demonstrations, tested on diverse granular foods, and benchmarked against a human baseline.</figcaption>
         </figure>
         <figure>
           <video class="media-video deferred-video" muted loop playsinline preload="none" poster="assets/study-comparison.jpg" width="1280" height="720" aria-label="Study diagram comparing policies trained from virtual reality and 3D space-mouse demonstrations">
             <source data-src="assets/study-comparison.mp4" type="video/mp4">
             <a href="assets/study-comparison.mp4">View the interface-comparison clip.</a>
           </video>
-          <figcaption><strong>3. Compare.</strong> VR and 3D space-mouse demonstrations are compared for near-human performance and generalization.</figcaption>
+          <figcaption><strong>Which interface?</strong> The same three methods are trained on 120 VR demonstrations or 120 space-mouse demonstrations and compared.</figcaption>
         </figure>
       </div>
     </section>
 
     <section id="simulations" class="section" aria-labelledby="simulations-title">
       <h2 id="simulations-title">Evaluation rollouts</h2>
+      <p class="section-intro">Training used rice, buckwheat, barley and pasta. Peas, beans and flakes were held out to test whether policies generalize to materials they have never seen.</p>
+      <h3 class="group-title"><span class="dot dot-seen"></span>Seen in training</h3>
       <div class="simulation-grid">
         <figure class="simulation-card">
           <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-barley.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping barley">
             <source data-src="assets/material-barley.mp4" type="video/mp4">
             <a href="assets/material-barley.mp4">View the barley clip.</a>
           </video>
-          <figcaption><strong>Barley.</strong> Elongated grains slide, align, and settle around the spoon.</figcaption>
+          <figcaption><strong>Barley.</strong> Oval grains (0.8&ndash;1.2&nbsp;cm) with the lowest friction of the training foods.</figcaption>
         </figure>
         <figure class="simulation-card">
-          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-macaroni.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping macaroni">
+          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-macaroni.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping macaroni pasta">
             <source data-src="assets/material-macaroni.mp4" type="video/mp4">
-            <a href="assets/material-macaroni.mp4">View the macaroni clip.</a>
+            <a href="assets/material-macaroni.mp4">View the pasta clip.</a>
           </video>
-          <figcaption><strong>Macaroni.</strong> Large curved pieces produce pronounced inter-particle contact.</figcaption>
+          <figcaption><strong>Pasta (macaroni).</strong> The largest pieces (2.0&ndash;3.5&nbsp;cm) and the hardest training food.</figcaption>
         </figure>
         <figure class="simulation-card">
           <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-buckwheat.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping buckwheat">
             <source data-src="assets/material-buckwheat.mp4" type="video/mp4">
             <a href="assets/material-buckwheat.mp4">View the buckwheat clip.</a>
           </video>
-          <figcaption><strong>Buckwheat.</strong> Dense, angular particles flow into the spoon during acquisition.</figcaption>
+          <figcaption><strong>Buckwheat.</strong> Small triangular grains (0.4&ndash;0.6&nbsp;cm) that flow into the spoon during acquisition.</figcaption>
         </figure>
+      </div>
+      <h3 class="group-title"><span class="dot dot-unseen"></span>Never seen in training <span class="group-note">generalization test</span></h3>
+      <div class="simulation-grid">
         <figure class="simulation-card">
-          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-flakes.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping flakes">
-            <source data-src="assets/material-flakes.mp4" type="video/mp4">
-            <a href="assets/material-flakes.mp4">View the flakes clip.</a>
-          </video>
-          <figcaption><strong>Flakes.</strong> Thin, irregular pieces overlap and shift under utensil motion.</figcaption>
-        </figure>
-        <figure class="simulation-card">
-          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-green-beans.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping green beans">
-            <source data-src="assets/material-green-beans.mp4" type="video/mp4">
-            <a href="assets/material-green-beans.mp4">View the green-bean clip.</a>
-          </video>
-          <figcaption><strong>Green beans.</strong> Curved pieces roll and interlock as the spoon lifts.</figcaption>
-        </figure>
-        <figure class="simulation-card">
-          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-peas.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping peas">
+          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-peas.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping peas, a food unseen during training">
             <source data-src="assets/material-peas.mp4" type="video/mp4">
             <a href="assets/material-peas.mp4">View the pea clip.</a>
           </video>
-          <figcaption><strong>Peas.</strong> Rounded particles roll and settle throughout the scoop.</figcaption>
+          <figcaption><strong>Peas.</strong> Never seen in training; BCQ trained on VR demonstrations succeeds 75% of the time.</figcaption>
+        </figure>
+        <figure class="simulation-card">
+          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-green-beans.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping beans, a food unseen during training">
+            <source data-src="assets/material-green-beans.mp4" type="video/mp4">
+            <a href="assets/material-green-beans.mp4">View the bean clip.</a>
+          </video>
+          <figcaption><strong>Beans.</strong> Never seen in training; BCQ trained on VR demonstrations succeeds 70% of the time.</figcaption>
+        </figure>
+        <figure class="simulation-card">
+          <video class="media-video material-video deferred-video" muted loop playsinline preload="none" poster="assets/material-flakes.jpg" width="1280" height="720" aria-label="Evaluation rollout of a robot policy scooping flakes, a food unseen during training">
+            <source data-src="assets/material-flakes.mp4" type="video/mp4">
+            <a href="assets/material-flakes.mp4">View the flakes clip.</a>
+          </video>
+          <figcaption><strong>Flakes.</strong> Thin, light, irregular pieces: the hardest material overall (60% for BCQ with VR demonstrations).</figcaption>
         </figure>
       </div>
     </section>
 
-    <section id="results" class="section" aria-labelledby="results-title">
+    <section id="results" class="section alt" aria-labelledby="results-title">
       <h2 id="results-title">Results</h2>
-      <p class="section-intro">Policies learned from VR demonstrations consistently achieved higher success rates than policies trained from 3D space-mouse demonstrations. BCQ performed best overall and generalized most strongly to unseen foods.</p>
+      <p class="section-intro">For every method, policies trained on VR demonstrations succeeded more often than policies trained on space-mouse demonstrations on every food, and spilled less. BCQ was the strongest method on every food and held up best on the unseen ones.</p>
 
+<figure class="viz" aria-label="Results charts">
+<div class="viz-legend" aria-hidden="true"><span><i style="background:var(--viz-vr)"></i>VR demonstrations (VRI)</span><span><i style="background:var(--viz-mouse)"></i>3D space mouse (3DM)</span></div>
+<div class="viz-panels">
+<div class="viz-panel"><h4>Success on training foods <span>higher is better</span></h4><svg class="viz-svg" viewBox="0 0 300 180" role="img" aria-labelledby="viz-train-t"><title id="viz-train-t">Success on training foods: VR vs space-mouse demonstrations, higher is better</title><line class="viz-grid" x1="84.0" y1="6" x2="84.0" y2="154"/><text class="viz-tick" x="84.0" y="170" text-anchor="middle">20%</text><line class="viz-grid" x1="132.0" y1="6" x2="132.0" y2="154"/><text class="viz-tick" x="132.0" y="170" text-anchor="middle">40%</text><line class="viz-grid" x1="180.0" y1="6" x2="180.0" y2="154"/><text class="viz-tick" x="180.0" y="170" text-anchor="middle">60%</text><line class="viz-grid" x1="228.0" y1="6" x2="228.0" y2="154"/><text class="viz-tick" x="228.0" y="170" text-anchor="middle">80%</text><line class="viz-grid" x1="276.0" y1="6" x2="276.0" y2="154"/><text class="viz-tick" x="276.0" y="170" text-anchor="middle">100%</text><g class="viz-row" tabindex="0"><title>BC: VR 76.3%, space mouse 57%</title><rect class="viz-hit" x="0" y="10.0" width="300" height="36"/><text class="viz-label" x="0" y="32.0">BC</text><line class="viz-link" x1="172.8" y1="28.0" x2="219.1" y2="28.0"/><circle cx="172.8" cy="28.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="219.1" cy="28.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="229.1" y="32.0" text-anchor="start">76</text><text class="viz-val" x="162.8" y="32.0" text-anchor="end">57</text></g><g class="viz-row" tabindex="0"><title>BC-RNN: VR 84.5%, space mouse 69.3%</title><rect class="viz-hit" x="0" y="46.0" width="300" height="36"/><text class="viz-label" x="0" y="68.0">BC-RNN</text><line class="viz-link" x1="202.3" y1="64.0" x2="238.8" y2="64.0"/><circle cx="202.3" cy="64.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="238.8" cy="64.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="248.8" y="68.0" text-anchor="start">84</text><text class="viz-val" x="192.3" y="68.0" text-anchor="end">69</text></g><g class="viz-row" tabindex="0"><title>BCQ: VR 88.3%, space mouse 78.3%</title><rect class="viz-hit" x="0" y="82.0" width="300" height="36"/><text class="viz-label" x="0" y="104.0">BCQ</text><line class="viz-link" x1="223.9" y1="100.0" x2="247.9" y2="100.0"/><circle cx="223.9" cy="100.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="247.9" cy="100.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="257.9" y="104.0" text-anchor="start">88</text><text class="viz-val" x="213.9" y="104.0" text-anchor="end">78</text></g><line class="viz-sep" x1="0" y1="118.0" x2="300" y2="118.0"/><g class="viz-row viz-human" tabindex="0"><title>Human expert: VR 94.5%, space mouse 88.5%</title><rect class="viz-hit" x="0" y="118.0" width="300" height="36"/><text class="viz-label" x="0" y="140.0">Human</text><line class="viz-link" x1="248.4" y1="136.0" x2="262.8" y2="136.0"/><circle cx="248.4" cy="136.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="262.8" cy="136.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="272.8" y="140.0" text-anchor="start">94</text><text class="viz-val" x="238.4" y="140.0" text-anchor="end">88</text></g></svg></div>
+<div class="viz-panel"><h4>Success on unseen foods <span>higher is better</span></h4><svg class="viz-svg" viewBox="0 0 300 144" role="img" aria-labelledby="viz-unseen-t"><title id="viz-unseen-t">Success on unseen foods: VR vs space-mouse demonstrations, higher is better</title><line class="viz-grid" x1="84.0" y1="6" x2="84.0" y2="118"/><text class="viz-tick" x="84.0" y="134" text-anchor="middle">20%</text><line class="viz-grid" x1="132.0" y1="6" x2="132.0" y2="118"/><text class="viz-tick" x="132.0" y="134" text-anchor="middle">40%</text><line class="viz-grid" x1="180.0" y1="6" x2="180.0" y2="118"/><text class="viz-tick" x="180.0" y="134" text-anchor="middle">60%</text><line class="viz-grid" x1="228.0" y1="6" x2="228.0" y2="118"/><text class="viz-tick" x="228.0" y="134" text-anchor="middle">80%</text><line class="viz-grid" x1="276.0" y1="6" x2="276.0" y2="118"/><text class="viz-tick" x="276.0" y="134" text-anchor="middle">100%</text><g class="viz-row" tabindex="0"><title>BC: VR 46.7%, space mouse 32.7%</title><rect class="viz-hit" x="0" y="10.0" width="300" height="36"/><text class="viz-label" x="0" y="32.0">BC</text><line class="viz-link" x1="114.5" y1="28.0" x2="148.1" y2="28.0"/><circle cx="114.5" cy="28.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="148.1" cy="28.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="158.1" y="32.0" text-anchor="start">47</text><text class="viz-val" x="104.5" y="32.0" text-anchor="end">33</text></g><g class="viz-row" tabindex="0"><title>BC-RNN: VR 58.3%, space mouse 42.7%</title><rect class="viz-hit" x="0" y="46.0" width="300" height="36"/><text class="viz-label" x="0" y="68.0">BC-RNN</text><line class="viz-link" x1="138.5" y1="64.0" x2="175.9" y2="64.0"/><circle cx="138.5" cy="64.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="175.9" cy="64.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="185.9" y="68.0" text-anchor="start">58</text><text class="viz-val" x="128.5" y="68.0" text-anchor="end">43</text></g><g class="viz-row" tabindex="0"><title>BCQ: VR 68.3%, space mouse 55%</title><rect class="viz-hit" x="0" y="82.0" width="300" height="36"/><text class="viz-label" x="0" y="104.0">BCQ</text><line class="viz-link" x1="168.0" y1="100.0" x2="199.9" y2="100.0"/><circle cx="168.0" cy="100.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="199.9" cy="100.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="209.9" y="104.0" text-anchor="start">68</text><text class="viz-val" x="158.0" y="104.0" text-anchor="end">55</text></g></svg></div>
+<div class="viz-panel"><h4>Food pieces spilled <span>fewer is better</span></h4><svg class="viz-svg" viewBox="0 0 300 180" role="img" aria-labelledby="viz-spill-t"><title id="viz-spill-t">Food pieces spilled: VR vs space-mouse demonstrations, fewer is better</title><line class="viz-grid" x1="84.0" y1="6" x2="84.0" y2="154"/><text class="viz-tick" x="84.0" y="170" text-anchor="middle">0</text><line class="viz-grid" x1="122.4" y1="6" x2="122.4" y2="154"/><text class="viz-tick" x="122.4" y="170" text-anchor="middle">10</text><line class="viz-grid" x1="160.8" y1="6" x2="160.8" y2="154"/><text class="viz-tick" x="160.8" y="170" text-anchor="middle">20</text><line class="viz-grid" x1="199.2" y1="6" x2="199.2" y2="154"/><text class="viz-tick" x="199.2" y="170" text-anchor="middle">30</text><line class="viz-grid" x1="237.6" y1="6" x2="237.6" y2="154"/><text class="viz-tick" x="237.6" y="170" text-anchor="middle">40</text><line class="viz-grid" x1="276.0" y1="6" x2="276.0" y2="154"/><text class="viz-tick" x="276.0" y="170" text-anchor="middle">50</text><g class="viz-row" tabindex="0"><title>BC: VR 20, space mouse 45</title><rect class="viz-hit" x="0" y="10.0" width="300" height="36"/><text class="viz-label" x="0" y="32.0">BC</text><line class="viz-link" x1="256.8" y1="28.0" x2="160.8" y2="28.0"/><circle cx="256.8" cy="28.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="160.8" cy="28.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="150.8" y="32.0" text-anchor="end">20</text><text class="viz-val" x="266.8" y="32.0" text-anchor="start">45</text></g><g class="viz-row" tabindex="0"><title>BC-RNN: VR 12, space mouse 25</title><rect class="viz-hit" x="0" y="46.0" width="300" height="36"/><text class="viz-label" x="0" y="68.0">BC-RNN</text><line class="viz-link" x1="180.0" y1="64.0" x2="130.1" y2="64.0"/><circle cx="180.0" cy="64.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="130.1" cy="64.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="120.1" y="68.0" text-anchor="end">12</text><text class="viz-val" x="190.0" y="68.0" text-anchor="start">25</text></g><g class="viz-row" tabindex="0"><title>BCQ: VR 8, space mouse 15</title><rect class="viz-hit" x="0" y="82.0" width="300" height="36"/><text class="viz-label" x="0" y="104.0">BCQ</text><line class="viz-link" x1="141.6" y1="100.0" x2="114.7" y2="100.0"/><circle cx="141.6" cy="100.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="114.7" cy="100.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="104.7" y="104.0" text-anchor="end">8</text><text class="viz-val" x="151.6" y="104.0" text-anchor="start">15</text></g><line class="viz-sep" x1="0" y1="118.0" x2="300" y2="118.0"/><g class="viz-row viz-human" tabindex="0"><title>Human expert: VR 3, space mouse 10</title><rect class="viz-hit" x="0" y="118.0" width="300" height="36"/><text class="viz-label" x="0" y="140.0">Human</text><line class="viz-link" x1="122.4" y1="136.0" x2="95.5" y2="136.0"/><circle cx="122.4" cy="136.0" r="6" fill="var(--viz-mouse)" class="viz-dot"/><circle cx="95.5" cy="136.0" r="6" fill="var(--viz-vr)" class="viz-dot"/><text class="viz-val viz-val-vr" x="85.5" y="140.0" text-anchor="end">3</text><text class="viz-val" x="132.4" y="140.0" text-anchor="start">10</text></g></svg></div>
+</div>
+<figcaption>Each line joins the same method trained on space-mouse demonstrations (light) and on VR demonstrations (dark). Success rates are averages from Table II; spillage is from Table III (training foods). Hover a row for exact values.</figcaption>
+</figure>
+
+      <ul class="result-points">
+        <li><strong>VR demonstrations help every method.</strong> Averaged over all foods, success rose from 47% to 64% for BC, 58% to 73% for BC-RNN, and 68% to 80% for BCQ.</li>
+        <li><strong>BCQ comes closest to the human.</strong> On the training foods it reaches 88% with VR demonstrations, against 95% for the human expert, and it spills 8 pieces on average against 15 with space-mouse data.</li>
+        <li><strong>Generalization is the hard part.</strong> On unseen foods every method drops, but BCQ trained on VR demonstrations still averages 68%.</li>
+      </ul>
+
+      <details class="full-results">
+        <summary>Full results tables (per food, from the paper)</summary>
       <div class="table-scroll" tabindex="0" aria-label="Success-rate results; scroll horizontally on small screens">
         <table class="results-table">
-          <caption><a href="https://arxiv.org/pdf/2608.18258">Table II from the paper</a>. Task success rate (%); VRI denotes virtual reality interface demonstrations and 3DM denotes 3D space-mouse demonstrations.</caption>
+          <caption><a href="https://arxiv.org/pdf/2608.18258">Table II from the paper</a>. Task success rate (%). VRI: virtual reality interface demonstrations; 3DM: 3D space-mouse demonstrations. Training and unseen averages are computed from the table.<br>* The human averages cover the four training foods only; humans were not evaluated on unseen foods.</caption>
           <thead>
             <tr>
               <th scope="col" rowspan="2">Material</th>
@@ -239,59 +329,182 @@
             <tr><th scope="row">Buckwheat</th><td>80</td><td>60</td><td>88</td><td>72</td><td>91</td><td>80</td><td>95</td><td>88</td></tr>
             <tr><th scope="row">Barley</th><td>78</td><td>58</td><td>85</td><td>70</td><td>89</td><td>78</td><td>96</td><td>90</td></tr>
             <tr><th scope="row">Pasta</th><td>65</td><td>45</td><td>75</td><td>60</td><td>80</td><td>70</td><td>90</td><td>85</td></tr>
+            <tr class="avg-row"><th scope="row">Training avg.</th><td>76.3</td><td>57.0</td><td>84.5</td><td>69.3</td><td class="best-model">88.3</td><td>78.3</td><td>94.5</td><td>88.5</td></tr>
             <tr class="group-row"><th colspan="9">Unseen materials</th></tr>
             <tr><th scope="row">Peas</th><td>55</td><td>40</td><td>65</td><td>50</td><td>75</td><td>65</td><td>&mdash;</td><td>&mdash;</td></tr>
             <tr><th scope="row">Beans</th><td>50</td><td>38</td><td>60</td><td>48</td><td>70</td><td>60</td><td>&mdash;</td><td>&mdash;</td></tr>
             <tr><th scope="row">Flakes</th><td>35</td><td>20</td><td>50</td><td>30</td><td>60</td><td>40</td><td>&mdash;</td><td>&mdash;</td></tr>
+            <tr class="avg-row"><th scope="row">Unseen avg.</th><td>46.7</td><td>32.7</td><td>58.3</td><td>42.7</td><td class="best-model">68.3</td><td>55.0</td><td>&mdash;</td><td>&mdash;</td></tr>
           </tbody>
           <tfoot>
-            <tr><th scope="row">All materials (avg.)</th><td>64</td><td>47</td><td>73</td><td>58</td><td class="best-model">80</td><td>68</td><td>95</td><td>89</td></tr>
+            <tr><th scope="row">All materials (avg.)</th><td>64</td><td>47</td><td>73</td><td>58</td><td class="best-model">80</td><td>68</td><td>95*</td><td>89*</td></tr>
           </tfoot>
         </table>
       </div>
-      <p class="result-note"><strong>Across all materials, BCQ reached 80% success with VR demonstrations versus 68% with 3D space-mouse demonstrations.</strong> Table III also reports lower BCQ spillage with VR data: 8 pieces on average compared with 15 for 3D space-mouse data.</p>
+
+      <h4 class="table-title">Spillage and completion time</h4>
+      <div class="table-scroll" tabindex="0" aria-label="Spillage and completion-time results; scroll horizontally on small screens">
+        <table class="results-table">
+          <caption><a href="https://arxiv.org/pdf/2608.18258">Table III from the paper</a>. Average number of food pieces spilled and task completion time on the training foods. Lower is better for both.</caption>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Metric</th>
+              <th scope="colgroup" colspan="2">BC</th>
+              <th scope="colgroup" colspan="2">BC-RNN</th>
+              <th scope="colgroup" colspan="2">BCQ</th>
+              <th scope="colgroup" colspan="2">Human</th>
+            </tr>
+            <tr>
+              <th scope="col"><abbr title="Virtual reality interface">VRI</abbr></th>
+              <th scope="col"><abbr title="3D space mouse">3DM</abbr></th>
+              <th scope="col"><abbr title="Virtual reality interface">VRI</abbr></th>
+              <th scope="col"><abbr title="3D space mouse">3DM</abbr></th>
+              <th scope="col"><abbr title="Virtual reality interface">VRI</abbr></th>
+              <th scope="col"><abbr title="3D space mouse">3DM</abbr></th>
+              <th scope="col"><abbr title="Virtual reality interface">VRI</abbr></th>
+              <th scope="col"><abbr title="3D space mouse">3DM</abbr></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Spillage (pieces)</th><td>20</td><td>45</td><td>12</td><td>25</td><td class="best-model">8</td><td>15</td><td>3</td><td>10</td></tr>
+            <tr><th scope="row">Completion time (s)</th><td>20</td><td>30</td><td>18</td><td>26</td><td class="best-model">15</td><td>22</td><td>14</td><td>19</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      </details>
     </section>
 
     <section class="section" aria-labelledby="parallel-title">
-      <h2 id="parallel-title">Vectorized environments</h2>
-      <p class="section-intro">VERAGMIL supports multiple simulated robot instances running concurrently, enabling vectorized environments for parallel policy training and evaluation.</p>
-      <figure class="vectorized-figure">
-        <video class="media-video deferred-video" muted loop playsinline preload="none" poster="assets/vectorized-environments.jpg" width="1280" height="720" aria-label="Multiple xArm7 robots running concurrently in vectorized VERAGMIL simulation environments">
-          <source data-src="assets/vectorized-environments.mp4" type="video/mp4">
-          <a href="assets/vectorized-environments.mp4">View the vectorized-environment clip.</a>
-        </video>
-        <figcaption>Parallel simulation instances can collect experience and evaluate policies concurrently.</figcaption>
-      </figure>
+      <div class="feature">
+        <div class="feature-text">
+          <h2 id="parallel-title">Vectorized environments</h2>
+          <p>VERAGMIL can run many simulated robots at the same time, enabling vectorized environments for parallel policy training and evaluation.</p>
+          <p class="feature-note">Shown here: a preliminary reinforcement-learning test. Extended evaluation on more complex tasks is planned.</p>
+        </div>
+        <figure class="vectorized-figure">
+          <div class="crop-caption">
+            <video class="media-video deferred-video" muted loop playsinline preload="none" poster="assets/vectorized-environments.jpg" width="1280" height="720" aria-label="Multiple xArm7 robots running concurrently in vectorized VERAGMIL simulation environments">
+              <source data-src="assets/vectorized-environments.mp4" type="video/mp4">
+              <a href="assets/vectorized-environments.mp4">View the vectorized-environment clip.</a>
+            </video>
+          </div>
+        </figure>
+      </div>
     </section>
 
-    <section id="paper" class="section prose">
+    <section id="details" class="section alt" aria-labelledby="details-title">
+      <h2 id="details-title">Technical details</h2>
+      <dl class="spec-list">
+        <div><dt>Simulator</dt><dd>NVIDIA Isaac Sim / Isaac Lab, built as an Omniverse extension; NVIDIA PhysX&nbsp;5 on the GPU.</dd></div>
+        <div><dt>Granular model</dt><dd>Each food piece is a rigid body simulated with position-based dynamics, with signed-distance-field (SDF) mesh colliders matched to each food's geometry. Per-food parameters are stored in USD.</dd></div>
+        <div><dt>Robots</dt><dd>UFactory xArm7 with a spoon end-effector in all experiments; the Unitree G1 humanoid and custom end-effectors are also supported.</dd></div>
+        <div><dt>Control</dt><dd>6-DoF end-effector command at 60&nbsp;Hz, converted to 7-DoF joint targets by inverse kinematics and tracked by a joint-space PD controller at 1&nbsp;kHz.</dd></div>
+        <div><dt>VR interface</dt><dd>Oculus Quest&nbsp;2; headset and controller poses are filtered and streamed at 100&nbsp;Hz, with RGB-D feedback from the simulation at 30&nbsp;Hz. The interface is a standalone ROS-based application; 3D space mice and gamepads are also supported.</dd></div>
+        <div><dt>Observations</dt><dd>7-DoF joint positions, end-effector pose, desired post-scoop pose, overhead RGB-D images, and relative end-effector motion.</dd></div>
+        <div><dt>Demonstrations</dt><dd>30 per training food &times; 4 foods = 120 per interface (VR and 3D space mouse), each 14&ndash;19&nbsp;s long (840&ndash;1,140 steps at 60&nbsp;Hz), recorded by one demonstrator.</dd></div>
+        <div><dt>Metrics</dt><dd>Success rate (less than 5% of volume spilled), spillage (pieces lost &times; piece size), task completion time, and generalization to unseen foods.</dd></div>
+        <div><dt>Hardware</dt><dd>Intel Core i7-14700K, 16&nbsp;GB RAM, NVIDIA RTX&nbsp;4060.</dd></div>
+      </dl>
+
+      <h3>Simulated materials</h3>
+      <div class="table-scroll" tabindex="0" aria-label="Physical properties of the simulated foods; scroll horizontally on small screens">
+        <table class="results-table props-table">
+          <caption><a href="https://arxiv.org/pdf/2608.18258">Table I from the paper</a>. Physical properties of the simulated foods.</caption>
+          <thead>
+            <tr><th scope="col">Food</th><th scope="col">Used for</th><th scope="col">Shape</th><th scope="col">Size (cm)</th><th scope="col">Friction coef.</th><th scope="col">Restitution</th><th scope="col">Density (g/cm³)</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Rice</th><td>Training</td><td>Elongated</td><td>0.5&ndash;0.7</td><td>0.20</td><td>0.10</td><td>1.45</td></tr>
+            <tr><th scope="row">Buckwheat</th><td>Training</td><td>Triangular</td><td>0.4&ndash;0.6</td><td>0.30</td><td>0.10</td><td>0.78</td></tr>
+            <tr><th scope="row">Barley</th><td>Training</td><td>Oval</td><td>0.8&ndash;1.2</td><td>0.18</td><td>0.15</td><td>1.25</td></tr>
+            <tr><th scope="row">Pasta</th><td>Training</td><td>Cylindrical</td><td>2.0&ndash;3.5</td><td>0.25</td><td>0.10</td><td>1.20</td></tr>
+            <tr><th scope="row">Peas</th><td>Unseen</td><td>Spherical</td><td>0.6&ndash;0.8</td><td>0.22</td><td>0.20</td><td>0.72</td></tr>
+            <tr><th scope="row">Beans</th><td>Unseen</td><td>Oval</td><td>1.0&ndash;1.8</td><td>0.25</td><td>0.20</td><td>1.00</td></tr>
+            <tr><th scope="row">Flakes</th><td>Unseen</td><td>Irregular</td><td>1.2&ndash;2.0</td><td>0.15</td><td>0.05</td><td>0.40</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Limitations and next steps</h3>
+      <ul class="limitations">
+        <li>All results are in simulation. Sim-to-real transfer and tests on a physical robot are future work.</li>
+        <li>Demonstrations come from a single demonstrator; a larger user study with usability and workload measures is planned.</li>
+        <li>Spillage is much lower than with the baselines, but fine control over small portions of granular material still needs improvement.</li>
+        <li>Planned extensions include more learning methods, reinforcement learning without demonstrations, more foods, and mixtures with liquids such as soups.</li>
+      </ul>
+    </section>
+
+    <section id="paper" class="section">
       <h2>Paper</h2>
-      <p class="official-title"><strong>VERAGMIL: Virtual Environment for Scooping Granular Foods with Imitation Learning Models</strong></p>
-      <p>Amanuel Ergogo, Diego Dall'Alba, and Przemyslaw Korzeniowski. IROS 2025, pages 13075–13082.</p>
+      <div class="paper-layout">
+        <a class="paper-thumb" href="https://arxiv.org/pdf/2608.18258" aria-label="Open the paper PDF">
+          <img src="assets/paper-page1.jpg" alt="First page of the VERAGMIL paper" width="520" height="673" loading="lazy">
+          <span>Read the PDF</span>
+        </a>
+        <div class="paper-body prose">
+          <p class="official-title"><strong>VERAGMIL: Virtual Environment for Scooping Granular Foods with Imitation Learning Models</strong></p>
+          <p>Amanuel Ergogo, Diego Dall'Alba, and Przemyslaw Korzeniowski. In <em>2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, pages 13075&ndash;13082. <a href="https://doi.org/10.1109/IROS60139.2025.11247362">doi:10.1109/IROS60139.2025.11247362</a></p>
+          <p class="paper-note">The arXiv version, <a href="https://arxiv.org/abs/2608.18258">arXiv:2608.18258</a>, carries the extended title <em>&ldquo;VERAGMIL: A Virtual Environment for Robot Learning of Contact-Rich Granular Material Manipulation&rdquo;</em>. It is the same work.</p>
 
-      <h3>Abstract</h3>
-      <p>Robot-Assisted Feeding (RAF) systems are essential for assisting individuals with disabilities or motor impairments in eating tasks. Manipulating granular food items, such as rice and beans, poses significant challenges due to their dynamic physical properties. Learning from human demonstrations offers a promising solution, but acquiring high-quality demonstrations is complex. VERAGMIL combines a high-fidelity simulator with an intuitive VR interface for recording demonstrations and supporting different imitation learning methods. Experiments compare BC, BC-RNN, and BCQ on scooping and transport tasks using VR and 3D space-mouse demonstrations. Results show that VR-based demonstrations lead to stronger policies, with BCQ performing best overall, especially in reducing spillage and approaching human performance.</p>
+          <h3>Abstract</h3>
+          <p>Manipulating granular food items, such as rice and beans, poses significant challenges due to their dynamic physical properties. Learning from human demonstrations offers a promising solution, but acquiring high-quality demonstrations is complex. To address this, we present VERAGMIL, a framework that combines a high-fidelity simulator with an intuitive Virtual Reality (VR) interface for recording demonstrations and supporting different imitation learning methods. VERAGMIL provides a realistic environment for training models to handle granular materials. It consists of robots, sensors, and various food items with distinct physical characteristics. We evaluate VERAGMIL by training three imitation learning models&mdash;BC, BC-RNN, and BCQ&mdash;on granular scooping and transporting tasks using both VR interface and 3D space mouse demonstrations, comparing them with a human-expert baseline. The models are assessed on success rate, spillage, generalization to unseen food items, and task completion time. Results show that VR-based demonstrations significantly outperform 3D space mouse data, with BCQ achieving the best overall performance, particularly in reducing spillage and approaching human performance. These findings underscore the effectiveness of our framework for training granular material handling.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="citation" class="section citation-section">
+    <section id="citation" class="section alt citation-section">
       <h2>Citation</h2>
-      <pre><code>@inproceedings{ergogo2025veragmil,
-  author    = {Ergogo, Amanuel and Dall'Alba, Diego and Korzeniowski, Przemyslaw},
-  title     = {VERAGMIL: Virtual Environment for Scooping Granular Foods with Imitation Learning Models},
-  booktitle = {2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-  year      = {2025},
-  pages     = {13075--13082},
-  doi       = {10.1109/IROS60139.2025.11247362}
+      <p class="section-intro">If you use VERAGMIL, please cite:</p>
+      <div class="bibtex">
+        <button type="button" class="copy-button" data-copy-target="bibtex-ieee">Copy BibTeX</button>
+        <pre><code id="bibtex-ieee">@inproceedings{ergogo2025veragmil,
+  author        = {Ergogo, Amanuel and Dall'Alba, Diego and Korzeniowski, Przemyslaw},
+  title         = {{VERAGMIL}: Virtual Environment for Scooping Granular Foods with Imitation Learning Models},
+  booktitle     = {2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year          = {2025},
+  pages         = {13075--13082},
+  doi           = {10.1109/IROS60139.2025.11247362},
+  eprint        = {2608.18258},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO}
 }</code></pre>
+      </div>
+
+      <h3>Acknowledgments</h3>
+      <p class="acknowledgments">This work was created within the project of the Minister of Science and Higher Education &ldquo;Support for the activity of Centers of Excellence established in Poland under Horizon 2020&rdquo;, contract number MEiN/2023/DIR/3796. It received funding from the European Union&rsquo;s Horizon 2020 research and innovation programme under grant agreement No 857533, and is supported by the Sano project carried out within the International Research Agendas programme of the Foundation for Polish Science, co-financed by the EU Regional Development Fund.</p>
+      <ul class="funder-logos" aria-label="Funders">
+        <li class="funder-eu"><img src="assets/logos/eu-flag.png" alt="European Union" height="120" loading="lazy"><span>Horizon 2020<br>grant No 857533</span></li>
+        <li><img src="assets/logos/ministry.png" alt="Ministry of Science and Higher Education, Republic of Poland" height="120" loading="lazy"></li>
+        <li><img src="assets/logos/fnp.png" alt="Foundation for Polish Science" height="120" loading="lazy"></li>
+        <li><img src="assets/logos/european-funds.png" alt="European Funds Smart Growth" height="120" loading="lazy"></li>
+        <li><img src="assets/logos/republic-of-poland.png" alt="Republic of Poland" height="120" loading="lazy"></li>
+        <li><img src="assets/logos/eu-erdf.png" alt="European Union, European Regional Development Fund" height="120" loading="lazy"></li>
+      </ul>
     </section>
   </main>
 
   <footer>
-    <p>Project page for VERAGMIL · IROS 2025</p>
-    <p><a href="https://github.com/AmanuelErgogo/VERAGMIL">Code and website source</a></p>
+    <p>VERAGMIL · IROS 2025 · Sano Centre for Computational Personalized Medicine</p>
+    <p>Contact: <a href="mailto:aergogo@usf.edu">aergogo@usf.edu</a></p>
   </footer>
 
   <script>
+    (() => {
+      document.querySelectorAll(".copy-button").forEach((button) => {
+        button.addEventListener("click", async () => {
+          const text = document.getElementById(button.dataset.copyTarget).textContent;
+          try {
+            await navigator.clipboard.writeText(text);
+            button.textContent = "Copied";
+          } catch {
+            button.textContent = "Select and copy";
+          }
+          setTimeout(() => { button.textContent = "Copy BibTeX"; }, 2000);
+        });
+      });
+    })();
+
     (() => {
       const videos = document.querySelectorAll(".deferred-video");
       const autoplayVideos = document.querySelectorAll("video[autoplay]");
